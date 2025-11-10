@@ -1,0 +1,16 @@
+{
+    "servers": {
+        "MCP Server for Azure AI Foundry": {
+            "command": "uvx",
+            "args": [
+                "--prerelease=allow",
+                "--no-cache",
+                "--from",
+                "git+https://github.com/dem108/mcp-foundry.git@msbuild2025",
+                "run-azure-ai-foundry-mcp",
+                "--envFile",
+                "${workspaceFolder}/.env"
+            ]
+        }
+    }
+}
